@@ -1,0 +1,67 @@
+[WARNING]  (8) : http_back/web3 changed its IP from 172.25.0.5 to 172.25.0.4 by DNS cache.
+http_back/web3 changed its IP from 172.25.0.5 to 172.25.0.4 by DNS cache.
+[WARNING]  (8) : Server http_back/web5 is going DOWN for maintenance (No IP for server ). 19 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web5 is going DOWN for maintenance (No IP for server ). 19 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web6 is going DOWN for maintenance (No IP for server ). 18 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web6 is going DOWN for maintenance (No IP for server ). 18 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web7 is going DOWN for maintenance (No IP for server ). 17 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web7 is going DOWN for maintenance (No IP for server ). 17 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web8 is going DOWN for maintenance (No IP for server ). 16 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web8 is going DOWN for maintenance (No IP for server ). 16 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web9 is going DOWN for maintenance (No IP for server ). 15 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web9 is going DOWN for maintenance (No IP for server ). 15 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web10 is going DOWN for maintenance (No IP for server ). 14 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web10 is going DOWN for maintenance (No IP for server ). 14 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web11 is going DOWN for maintenance (No IP for server ). 13 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web11 is going DOWN for maintenance (No IP for server ). 13 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web12 is going DOWN for maintenance (No IP for server ). 12 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web12 is going DOWN for maintenance (No IP for server ). 12 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web13 is going DOWN for maintenance (No IP for server ). 11 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web13 is going DOWN for maintenance (No IP for server ). 11 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web14 is going DOWN for maintenance (No IP for server ). 10 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web14 is going DOWN for maintenance (No IP for server ). 10 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web15 is going DOWN for maintenance (No IP for server ). 9 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web15 is going DOWN for maintenance (No IP for server ). 9 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web16 is going DOWN for maintenance (No IP for server ). 8 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web16 is going DOWN for maintenance (No IP for server ). 8 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web17 is going DOWN for maintenance (No IP for server ). 7 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web17 is going DOWN for maintenance (No IP for server ). 7 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web18 is going DOWN for maintenance (No IP for server ). 6 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web18 is going DOWN for maintenance (No IP for server ). 6 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web19 is going DOWN for maintenance (No IP for server ). 5 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web19 is going DOWN for maintenance (No IP for server ). 5 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web20 is going DOWN for maintenance (No IP for server ). 4 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web20 is going DOWN for maintenance (No IP for server ). 4 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+172.25.0.1:53684 [15/Apr/2026:07:37:07.071] http_front http_back/web1 0/0/0/0/0 200 204 - - ---- 1/1/0/0/0 0/0 "GET / HTTP/1.1"
+[WARNING]  (8) : Server http_back/web5 is going DOWN for maintenance (No IP for server ). 19 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web5 is going DOWN for maintenance (No IP for server ). 19 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web6 is going DOWN for maintenance (No IP for server ). 18 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web6 is going DOWN for maintenance (No IP for server ). 18 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web7 is going DOWN for maintenance (No IP for server ). 17 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web7 is going DOWN for maintenance (No IP for server ). 17 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web8 is going DOWN for maintenance (No IP for server ). 16 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web8 is going DOWN for maintenance (No IP for server ). 16 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web9 is going DOWN for maintenance (No IP for server ). 15 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web9 is going DOWN for maintenance (No IP for server ). 15 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web10 is going DOWN for maintenance (No IP for server ). 14 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web10 is going DOWN for maintenance (No IP for server ). 14 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web11 is going DOWN for maintenance (No IP for server ). 13 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web11 is going DOWN for maintenance (No IP for server ). 13 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web12 is going DOWN for maintenance (No IP for server ). 12 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web12 is going DOWN for maintenance (No IP for server ). 12 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web13 is going DOWN for maintenance (No IP for server ). 11 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web13 is going DOWN for maintenance (No IP for server ). 11 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web14 is going DOWN for maintenance (No IP for server ). 10 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web14 is going DOWN for maintenance (No IP for server ). 10 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web15 is going DOWN for maintenance (No IP for server ). 9 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web15 is going DOWN for maintenance (No IP for server ). 9 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web16 is going DOWN for maintenance (No IP for server ). 8 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web16 is going DOWN for maintenance (No IP for server ). 8 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web17 is going DOWN for maintenance (No IP for server ). 7 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web17 is going DOWN for maintenance (No IP for server ). 7 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web18 is going DOWN for maintenance (No IP for server ). 6 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web18 is going DOWN for maintenance (No IP for server ). 6 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web19 is going DOWN for maintenance (No IP for server ). 5 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web19 is going DOWN for maintenance (No IP for server ). 5 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server http_back/web20 is going DOWN for maintenance (No IP for server ). 4 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server http_back/web20 is going DOWN for maintenance (No IP for server ). 4 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.

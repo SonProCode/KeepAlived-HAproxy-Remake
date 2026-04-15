@@ -1,0 +1,58 @@
+Wed Apr 15 07:32:49 2026: Starting Keepalived v2.3.4 (06/10,2025)
+Wed Apr 15 07:32:49 2026: WARNING - keepalived was built for newer Linux 6.16.12, running on Linux 5.4.0-216-generic #236-Ubuntu SMP Fri Apr 11 19:53:21 UTC 2025
+Wed Apr 15 07:32:49 2026: Command line: 'keepalived' '-n' '-D' '-f' '/etc/keepalived/keepalived.conf' '--dont-fork'
+Wed Apr 15 07:32:49 2026:               '--log-console'
+Wed Apr 15 07:32:49 2026: Opening file '/etc/keepalived/keepalived.conf'.
+Wed Apr 15 07:32:49 2026: Configuration file /etc/keepalived/keepalived.conf
+Wed Apr 15 07:32:49 2026: NOTICE: setting config option max_auto_priority should result in better keepalived performance
+Wed Apr 15 07:32:49 2026: Starting VRRP child process, pid=9
+Wed Apr 15 07:32:49 2026: Registering Kernel netlink reflector
+Wed Apr 15 07:32:49 2026: Registering Kernel netlink command channel
+Wed Apr 15 07:32:49 2026: Assigned address 172.25.0.12 for interface eth0
+Wed Apr 15 07:32:49 2026: Registering gratuitous ARP shared channel
+Wed Apr 15 07:32:49 2026: (VI_1) removing VIPs.
+Wed Apr 15 07:32:49 2026: Startup complete
+Wed Apr 15 07:32:49 2026: (VI_1) removing VIPs.
+Wed Apr 15 07:32:49 2026: (VI_1) Entering BACKUP STATE (init)
+Wed Apr 15 07:32:49 2026: VRRP sockpool: [ifindex(  2), family(IPv4), proto(112), fd(13,14) , unicast, address(172.25.0.12)]
+Wed Apr 15 07:32:49 2026: Script `chk_haproxy` now returning 1
+Wed Apr 15 07:32:49 2026: VRRP_Script(chk_haproxy) failed (exited with status 1)
+Wed Apr 15 07:32:52 2026: (VI_1) master set to 172.25.0.11
+Wed Apr 15 07:36:16 2026: Starting Keepalived v2.3.4 (06/10,2025)
+Wed Apr 15 07:36:16 2026: WARNING - keepalived was built for newer Linux 6.16.12, running on Linux 5.4.0-216-generic #236-Ubuntu SMP Fri Apr 11 19:53:21 UTC 2025
+Wed Apr 15 07:36:16 2026: Command line: 'keepalived' '-n' '-D' '-f' '/etc/keepalived/keepalived.conf' '--dont-fork'
+Wed Apr 15 07:36:16 2026:               '--log-console'
+Wed Apr 15 07:36:16 2026: Opening file '/etc/keepalived/keepalived.conf'.
+Wed Apr 15 07:36:16 2026: Configuration file /etc/keepalived/keepalived.conf
+Wed Apr 15 07:36:16 2026: NOTICE: setting config option max_auto_priority should result in better keepalived performance
+Wed Apr 15 07:36:16 2026: Starting VRRP child process, pid=10
+Wed Apr 15 07:36:16 2026: Registering Kernel netlink reflector
+Wed Apr 15 07:36:16 2026: Registering Kernel netlink command channel
+Wed Apr 15 07:36:16 2026: Assigned address 172.25.0.12 for interface eth0
+Wed Apr 15 07:36:16 2026: Registering gratuitous ARP shared channel
+Wed Apr 15 07:36:16 2026: (VI_1) removing VIPs.
+Wed Apr 15 07:36:16 2026: Startup complete
+Wed Apr 15 07:36:16 2026: (VI_1) removing VIPs.
+Wed Apr 15 07:36:16 2026: (VI_1) Entering BACKUP STATE (init)
+Wed Apr 15 07:36:16 2026: VRRP sockpool: [ifindex(  2), family(IPv4), proto(112), fd(13,14) , unicast, address(172.25.0.12)]
+Wed Apr 15 07:36:16 2026: Script `chk_haproxy` now returning 1
+Wed Apr 15 07:36:16 2026: VRRP_Script(chk_haproxy) failed (exited with status 1)
+Wed Apr 15 07:36:19 2026: (VI_1) master set to 172.25.0.11
+Wed Apr 15 07:40:44 2026: (VI_1) Receive advertisement timeout
+Wed Apr 15 07:40:44 2026: (VI_1) Entering MASTER STATE
+Wed Apr 15 07:40:44 2026: (VI_1) setting VIPs.
+Wed Apr 15 07:40:44 2026: (VI_1) Sending/queueing gratuitous ARPs on eth0 for 172.25.0.100
+Wed Apr 15 07:40:44 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Wed Apr 15 07:40:44 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Wed Apr 15 07:40:44 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Wed Apr 15 07:40:44 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Wed Apr 15 07:40:44 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Wed Apr 15 07:40:49 2026: (VI_1) Sending/queueing gratuitous ARPs on eth0 for 172.25.0.100
+Wed Apr 15 07:40:49 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Wed Apr 15 07:40:49 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Wed Apr 15 07:40:49 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Wed Apr 15 07:40:49 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Wed Apr 15 07:40:49 2026: Sending gratuitous ARP on eth0 for 172.25.0.100
+Wed Apr 15 08:10:15 2026: (VI_1) Master received advert from 172.25.0.11 with higher priority 150, ours 120
+Wed Apr 15 08:10:15 2026: (VI_1) Entering BACKUP STATE
+Wed Apr 15 08:10:15 2026: (VI_1) removing VIPs.
